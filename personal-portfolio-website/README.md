@@ -2,6 +2,8 @@
 
 A responsive, multi-page personal portfolio website built with **HTML5**, **CSS3**, **JavaScript**, and **Bootstrap 5**.
 
+**Live site:** Hosted on Netlify — _[insert your Netlify URL, e.g. https://arjunahlawat.netlify.app]_
+
 ## Pages
 
 | Page | Description |
@@ -22,7 +24,11 @@ A responsive, multi-page personal portfolio website built with **HTML5**, **CSS3
 3. Open `index.html` in a browser, or use the **VS Code Live Server** extension.
 4. An internet connection is required for the Bootstrap and Google Fonts CDN links.
 
-## Contact Form Deployment
+## Deployment
+
+This site is deployed and available on **Netlify**. The contact form and custom 404 page both rely on Netlify's built-in features.
+
+### Contact Form
 
 The contact form uses **Netlify Forms** markup (`data-netlify="true"`). After deploying:
 
@@ -31,13 +37,10 @@ The contact form uses **Netlify Forms** markup (`data-netlify="true"`). After de
 - Submit a test message on the live site and confirm it appears in Netlify Forms.
 - The form redirects to `thank-you.html` after submission.
 
-## 404 Page on Netlify
+### 404 Page
 
 The included `404.html` is automatically served by Netlify for missing routes.
 
-## Image Placeholders
+## Project Source
 
-Search the HTML files for `INSERT IMAGE HERE`. Comments identify where to add images. Keep images in `assets/images/` and use relative paths, for example:
-
-```html
-<img src="assets/images/profile.jpg" alt="Portrait of Arjun Ahlawat">
+Repository: [https://github.com/gridlock470/Portfolio](https://github.com/gridlock470/Portfolio)
